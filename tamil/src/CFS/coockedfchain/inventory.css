@@ -1,0 +1,166 @@
+body {
+    font-family: 'Helvetica Neue', sans-serif;
+    background-color: #141414;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.inventory-page {
+    max-width: 1300px;
+    margin: auto;
+    padding: 30px;
+    background-color: #181818a1;
+    border-radius: 10px;
+
+}
+
+.inventory-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.inventory-header h2 {
+    font-size: 30px;
+    color: white;
+}
+
+.add-item-btn {
+    padding: 12px 30px;
+    font-size: 18px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-item-btn:hover {
+    background-color: #f40612;
+}
+
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.inventory-table th,
+.inventory-table td {
+    padding: 15px 20px;
+    border: 1px solid #333;
+    text-align: left;
+    color: white;
+}
+
+.inventory-table th {
+    background-color: #222;
+    font-weight: bold;
+}
+
+.inventory-table tr:nth-child(even) {
+    background-color: #333;
+}
+
+.inventory-table tr:hover {
+    background-color: #444;
+}
+
+.inventory-table button {
+    padding: 8px 15px;
+    font-size: 16px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.inventory-table button:hover {
+    opacity: 0.8;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inventory-form {
+    background: #222;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+}
+
+.inventory-form label {
+    font-size: 16px;
+    color: white;
+}
+
+.inventory-form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 6px;
+    background-color: #333;
+    border: 1px solid #444;
+    color: white;
+    font-size: 16px;
+}
+
+.inventory-form input:focus {
+    outline: none;
+    border-color: #e50914;
+}
+
+.inventory-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e50914;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.inventory-form button:hover {
+    background-color: #f40612;
+}
+
+.close-btn {
+    padding: 12px 20px;
+    background-color: #444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    background-color: #555;
+}
